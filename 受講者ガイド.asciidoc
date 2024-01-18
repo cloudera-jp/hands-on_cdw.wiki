@@ -11,4 +11,6 @@ Dimension テーブル::
   * airports (3,300行)
   * planes (5,000行)
 
+![img_1](https://github.com/cloudera-jp/hands-on_cdw/assets/154570488/088cfa37-40ce-470a-a806-f56783f9915f)
+
 
